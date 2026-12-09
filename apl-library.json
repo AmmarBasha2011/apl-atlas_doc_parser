@@ -1,20 +1,20 @@
 {
-  "name": "atlas_doc_parser",
-  "package": "atlas_doc_parser",
-  "version": "1.0.0",
-  "title": "مكتبة atlas_doc_parser — مكتبة atlas_doc_parser للغة APL للغة APL",
-  "description": "مكتبة atlas_doc_parser للغة APL. كلمات عربية للغة APL تلف حزمة atlas_doc_parser.",
-  "entry": "atlas_doc_parser_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "atlas_doc_parser"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "atlas_doc_parser"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-atlas_doc_parser"
+ "name": "atlas_doc_parser",
+ "package": "atlas_doc_parser",
+ "version": "1.0.0",
+ "title": "مكتبة atlas_doc_parser للغة APL",
+ "description": "مكتبة atlas_doc_parser للغة APL. كلمات عربية للغة APL تلف حزمة atlas_doc_parser.",
+ "entry": "atlas_doc_parser_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "atlas_doc_parser"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "atlas_doc_parser"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-atlas_doc_parser"
 }
