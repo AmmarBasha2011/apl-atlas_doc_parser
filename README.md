@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة atlas_doc_parser للغة APL
 
 مكتبة atlas_doc_parser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `atlas_doc_parser`.
